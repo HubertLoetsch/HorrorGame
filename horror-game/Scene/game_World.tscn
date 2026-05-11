@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://44wjpvi0bv44"]
+
+[ext_resource type="PackedScene" uid="uid://c186xqii2u4qv" path="res://Scene/player.tscn" id="1_6001a"]
+
+[node name="game_World" type="Node2D" unique_id=418302044]
+
+[node name="player" parent="." unique_id=2117312673 instance=ExtResource("1_6001a")]
+unique_name_in_owner = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1422115561]
